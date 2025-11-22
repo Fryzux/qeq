@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/test-app/' // Замените на реальное название
+  base: '/qeq/' // <- поменяй на имя репозитория
 })
